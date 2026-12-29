@@ -1,0 +1,9 @@
+{
+  "domain": "woow_ha_remote_ha_control",
+  "mode": "flow",
+  "answers": {
+    "user": {
+      "type": "Setup as remote node"
+    }
+  }
+}
